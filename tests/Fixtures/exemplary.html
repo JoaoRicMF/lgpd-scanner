@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Empresa Exemplar — Soluções Digitais</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Início</a>
+            <a href="/sobre">Sobre</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Transparência e Proteção de Dados</h1>
+        <p>Nosso portal respeita a sua privacidade desde a concepção.</p>
+
+        <section>
+            <h2>Fale conosco</h2>
+            <form action="/contato" method="post">
+                <label for="nome">Nome completo</label>
+                <input id="nome" name="nome" type="text" required>
+
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="telefone">Telefone</label>
+                <input id="telefone" name="telefone" type="tel">
+
+                <label>
+                    <input type="checkbox" name="consentimento" required>
+                    Concordo com o tratamento dos meus dados pessoais conforme a
+                    <a href="/privacidade">Política de Privacidade</a>.
+                </label>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="cookie-consent-banner" class="lgpd-cookie-banner" role="dialog" aria-label="Preferências de Cookies">
+        <p>Utilizamos cookies estritamente necessários e, mediante consentimento, cookies de desempenho.</p>
+        <button type="button">Aceitar cookies</button>
+        <button type="button">Rejeitar não essenciais</button>
+        <button type="button">Gerenciar preferências</button>
+    </div>
+
+    <footer>
+        <p>Encarregado pelo tratamento de dados (DPO): Maria Silva — <a href="mailto:dpo@exemplar.com.br">dpo@exemplar.com.br</a></p>
+        <ul>
+            <li><a href="/politica-de-privacidade">Política de Privacidade</a></li>
+            <li><a href="/termos-de-uso">Termos de Uso</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Dependencias gerenciadas pelo Composer
+/vendor/
+
+# Banco SQLite local e arquivos auxiliares (WAL/SHM)
+/data/*.sqlite
+/data/*.sqlite-*
+
+# Sal local do rate limiter (gerado automaticamente fora do banco)
+/data/.rate_limit_salt
+
+# Variaveis de ambiente locais
+.env
+.env.local
+
+# Cache de testes e IDE
+/.phpunit.cache/
+.phpunit.result.cache
+.DS_Store
+Thumbs.db

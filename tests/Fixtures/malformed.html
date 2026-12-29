@@ -1,0 +1,12 @@
+<html><head><title>Malformado <script>alert("xss")</script></title>
+<body>
+<div class="unclosed"><p>Texto quebrado sem fechar tags
+<form action="/lead">
+<input type="text" name="cpf" placeholder="CPF do titular">
+<input type="email" name="email">
+<!-- falta aviso de privacidade -->
+<button>OK</form>
+<footer>
+<a href="/privacidade?ref=<script>alert(1)</script>">Política de Privacidade <img src=x onerror=alert(1)></a>
+<p>Contato DPO: privacidade@malformado.org.br
+</footer>

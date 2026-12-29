@@ -1,0 +1,36 @@
+{
+    "name": "portfolio/lgpd-scanner",
+    "description": "Auditoria automatizada de sinais publicos de privacidade e LGPD em sites web.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-json": "*",
+        "ext-libxml": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "LgpdScanner\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LgpdScanner\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --colors=always"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
